@@ -5,3 +5,4 @@ The OWASP Zed Attack Proxy (ZAP) is one of the world’s most popular free secur
 
 For more general information about ZAP go to the [ZAP home page](https://www.owasp.org/index.php/ZAP)
 
+You wants to run ZAP on your local machine then go [here](https://github.com/zaproxy/zaproxy/wiki/RunningZAPLocally).
